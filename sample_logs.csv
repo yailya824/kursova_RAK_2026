@@ -1,0 +1,8 @@
+user,ip,status,time
+user1,192.168.0.1,success,10:00
+user1,192.168.0.1,fail,10:01
+user2,10.0.0.5,success,10:02
+user3,8.8.8.8,fail,10:03
+user3,8.8.8.8,fail,10:04
+user3,8.8.8.8,fail,10:05
+user4,1.1.1.1,success,10:06
